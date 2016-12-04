@@ -10,12 +10,15 @@ Which file extensions did you enable linting, and which bears were used?
 
 | Ext.  | Bears used
 | ----- | -----------
-| .*    | FilenameBear, InvalidLinkBear, LineCountBear, LineLengthBear, SpaceConsistencyBear
+| .*    | coalaBear, FilenameBear, InvalidLinkBear
+| .c    | ClangComplexityBear, GNUIndentBear, CSecurityBear
+| .h    | ClangComplexityBear, GNUIndentBear, CSecurityBear, CPPCheckBear, CPPCleanBear
+| .yml  | YAMLLintBear, LineLengthBear
+| .m    | ClangBear, LineLengthBear, ClangFunctionDifferenceBear, ClangASTPrintBear, ClangComplexityBear, ClangCloneDetectionBear, MatlabIndentationBear
+| .md   | MarkdownBear, LineLengthBear
+| .html | BootLintBear, HTMLLintBear, LineLengthBear
+| .py   | PEP8Bear
 | .java | CheckstyleBear
-| .xml  | XMLBear, LineLengthBear
-| .html | LineLengthBear, BootLintBear, HTMLLintBear
-| .md   | MarkdownBear
-| .m    | ClangComplexityBear, ClangBear
 
 Which file types are not supported? none
 
