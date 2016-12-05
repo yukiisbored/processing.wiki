@@ -339,9 +339,9 @@ build/macosx/appbundler/native/main.m
 
 # Manual lint removal results
 
-https://travis-ci.org/yukiisbored/processing/builds/181301895
+https://travis-ci.org/yukiisbored/processing/builds/181345198
 
-https://clbin.com/77AF0
+https://clbin.com/K3L6T
 
 Status: Green
 
