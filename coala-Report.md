@@ -351,15 +351,13 @@ Which file types did you succeed to lint (clean)? .java, .md, .xml
 
 Which file types still have errors? .java, .md, .xml
 
-Which bears still report errors? JavaPMDBear, CPDBear, XMLLintBear, MarkdownBear
+Which bears still report errors? JavaPMDBear, CPDBear, MarkdownBear
 
 ## Analysis
 
 JavaPMDBear cannot be fixed because the rule sets cannot be defined manually (define the limits), the violations are always Useless Parantheses, If statements without curly braces, Avoid modifiers which are implied, Short names, too many methods, etc. Disabling those requires disabling almost everything so I decided to drop the whole thing instead.
 
 CPDBear is disabled due to massive code duplication.
-
-XMLBear is disabled due to common complaints about Indentation even though they're used for making things look neat.
 
 MarkdownBear is disabled due to an almost 100% rewrite.
 
@@ -700,98 +698,6 @@ core/src/processing/opengl/PJOGL.java
 |1019| 
 |    | [NORMAL] CPDBear:
 |    | Duplicate code found.
-```
-
-### XMLBear
-
-```
-|    | XML can be formatted better.
-|----|    | /app/build/build.xml
-|    |++++| /app/build/build.xml
-|1370|1370|         <include name="processing/**" />
-|1371|1371|       </packageset>
-|1372|1372|       <packageset dir="../java/libraries/io/src">
-|1373|    |-        <include name="antlr/**" />
-|1374|    |-        <include name="processing/**" />
-|    |1373|+        <include name="antlr/**"/>
-|    |1374|+        <include name="processing/**"/>
-|1375|1375|       </packageset>
-|1376|1376|       <packageset dir="../java/libraries/net/src">
-|1377|1377|         <include name="antlr/**" />
-[INFO][11:00:29] Applied 'ShowPatchAction' on 'build/build.xml' from 'XMLBear'.
-|    | [NORMAL] XMLBear:
-|    | XML can be formatted better.
-|----|    | /app/build/build.xml
-|    |++++| /app/build/build.xml
-|1374|1374|         <include name="processing/**" />
-|1375|1375|       </packageset>
-|1376|1376|       <packageset dir="../java/libraries/net/src">
-|1377|    |-        <include name="antlr/**" />
-|1378|    |-        <include name="processing/**" />
-|    |1377|+        <include name="antlr/**"/>
-|    |1378|+        <include name="processing/**"/>
-|1379|1379|       </packageset>
-|1380|1380|       <packageset dir="../java/libraries/pdf/src">
-|1381|1381|         <include name="antlr/**" />
-[INFO][11:00:29] Applied 'ShowPatchAction' on 'build/build.xml' from 'XMLBear'.
-|    | [NORMAL] XMLBear:
-|    | XML can be formatted better.
-|----|    | /app/build/build.xml
-|    |++++| /app/build/build.xml
-|1378|1378|         <include name="processing/**" />
-|1379|1379|       </packageset>
-|1380|1380|       <packageset dir="../java/libraries/pdf/src">
-|1381|    |-        <include name="antlr/**" />
-|1382|    |-        <include name="processing/**" />
-|    |1381|+        <include name="antlr/**"/>
-|    |1382|+        <include name="processing/**"/>
-|1383|1383|       </packageset>
-|1384|1384|       <packageset dir="../java/libraries/serial/src">
-|1385|1385|         <include name="antlr/**" />
-[INFO][11:00:29] Applied 'ShowPatchAction' on 'build/build.xml' from 'XMLBear'.
-|    | [NORMAL] XMLBear:
-|    | XML can be formatted better.
-|----|    | /app/build/build.xml
-|    |++++| /app/build/build.xml
-|1382|1382|         <include name="processing/**" />
-|1383|1383|       </packageset>
-|1384|1384|       <packageset dir="../java/libraries/serial/src">
-|1385|    |-        <include name="antlr/**" />
-|1386|    |-        <include name="processing/**" />
-|    |1385|+        <include name="antlr/**"/>
-|    |1386|+        <include name="processing/**"/>
-|1387|1387|       </packageset>
-|1388|1388|       <packageset dir="../java/libraries/svg/src">
-|1389|1389|         <include name="antlr/**" />
-[INFO][11:00:29] Applied 'ShowPatchAction' on 'build/build.xml' from 'XMLBear'.
-|    | [NORMAL] XMLBear:
-|    | XML can be formatted better.
-|----|    | /app/build/build.xml
-|    |++++| /app/build/build.xml
-|1386|1386|         <include name="processing/**" />
-|1387|1387|       </packageset>
-|1388|1388|       <packageset dir="../java/libraries/svg/src">
-|1389|    |-        <include name="antlr/**" />
-|1390|    |-        <include name="processing/**" />
-|    |1389|+        <include name="antlr/**"/>
-|    |1390|+        <include name="processing/**"/>
-|1391|1391|       </packageset>
-|1392|1392|     </javadoc>
-|1393|1393| 
-|    | [NORMAL] XMLBear:
-[INFO][11:00:29] Applied 'ShowPatchAction' on 'build/build.xml' from 'XMLBear'.
-|    | XML can be formatted better.
-|----|    | /app/build/build.xml
-|    |++++| /app/build/build.xml
-|1436|1436|   <!-- Run It!       -->
-|1437|1437|   <!-- - - - - - - - -->
-|1438|1438|   
-|1439|    |-  <target name="clean" description="Perform a spring cleaning" 
-|1440|    |-          depends="linux-clean, windows-clean, macosx-clean, subprojects-clean">
-|    |1439|+  <target name="clean" description="Perform a spring cleaning" depends="linux-clean, windows-clean, macosx-clean, subprojects-clean">
-|1441|1440|   </target>
-|1442|1441| 
-|1443|1442| </project>
 ```
 
 ### MarkdownBear
