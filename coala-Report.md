@@ -347,7 +347,7 @@ Status: Green
 
 ## File types
 
-Which file types did you succeed to lint (clean)? .java, .md, .xml
+Which file types did you succeed to lint (clean)? .java, .md, .xml, .yml
 
 Which file types still have errors? none
 
